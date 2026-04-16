@@ -1,0 +1,53 @@
+ /*Sintaxe do CSS*/
+/*  elemento {propriedade:valor}*/
+/* RESET CSS */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {background-color: burlywood;}
+h1{color: rgb(111, 97, 97);}
+h2{background-color: rgb(140, 140, 22);}
+/*Criar regras para alterar a cor de fundo
+dos blocos header, main e footer */
+header{
+    /*background-color: darkseagreen;*/
+    /*WIDTH - ALTERA A LARGURA DO ELEMENTO*/
+    width: 100%;
+   
+  
+} 
+main {
+    background-color: cadetblue;
+    width: 80%;
+}
+footer{
+    background-color: chocolate;
+    width: 100%;
+}
+h1{display: inline;}
+img {}
+
+li {display: inline;}
+nav {
+    background-color: rgb(195, 164, 164);
+    /*TEXT-ALIGN - Alinhamento do texto*/
+    text-align: center;
+   
+}
+#topo {
+    width:90%;
+    background-color: blueviolet;
+    text-align: center;
+    margin: 0 auto; /*centraliza os elemento na horizontal*/
+    margin-top:20px;
+    border-radius: 20px;
+}
+header{
+    height: 250px;
+}
+img {
+    border-radius: 50%;
+}
